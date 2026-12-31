@@ -1,0 +1,17 @@
+name: 오류 신고
+description: 달이 정상적으로 동작하지 않을 때
+body:
+  - type: markdown
+    attributes:
+      value: "누구나 볼 수 있는 글입니다. **일정 내용, 이메일 주소, 로그인 파일은 올리지 마세요.** 사진에 일정이 보이면 가려 주세요."
+  - type: textarea
+    id: what
+    attributes: { label: "무슨 일이 있었나요?", description: "무엇을 했을 때 어떻게 됐는지 적어 주세요." }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: "달 버전", description: "설정 → 정보에 있습니다.", placeholder: "1.0.0" }
+    validations: { required: true }
+  - type: input
+    id: windows
+    attributes: { label: "Windows 버전", placeholder: "Windows 11 25H2" }
