@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 문제 해결 안내
+    url: https://dalwidget.com/start
+    about: 로그인, 동기화, 알림 문제의 해결 방법을 먼저 확인할 수 있습니다.
+  - name: 소스 코드 요청, 비공개 문의
+    url: https://dalwidget.com/contact
+    about: 문의하기 페이지에서 이메일을 보내 주세요.

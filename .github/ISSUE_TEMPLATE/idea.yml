@@ -1,0 +1,7 @@
+name: 기능 제안
+description: 필요한 기능이나 개선할 점
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: "어떤 점이 바뀌면 좋을까요?", description: "어떤 때 필요한지도 적어 주시면 도움이 됩니다." }
+    validations: { required: true }
